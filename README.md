@@ -10,4 +10,4 @@ life in campus, HavenFind's aim is to make house hunting easier and simple.
 -Google maps to help you find your way to the property
 -Listing option where propety owners can list their properties and interact with potential tenants/buyers
 ##Live Demo
-[Visit HavenFind here]()
+[Visit HavenFind here](https://dmkkerl-web.github.io/HavenFind/)
