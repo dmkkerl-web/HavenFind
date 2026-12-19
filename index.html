@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<!----------navbar----------------------------->
+
+
+
+<nav class="navbar">
+    <div class="logo">
+        <img src="Icons/home.png">
+        <p>Haven<span>Find</span></p>
+    </div>
+    <ul class="links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#Listings">Listings</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    
+    <div class="right">
+    <a href="#"class="sign-in">Sign in</a>
+    <a href="#"class="list">List a property</a>
+    </div>
+   
+</nav>
+
+
+<!----------hero-------------------------->
+
+
+<section class="hero" id="home">
+    <div class="container">
+        <h1>Find a place that feels like <span><i>home</i></span>
+        </h1>
+        <p>Browse quality homes that match your lifestyle and budget</p>
+    
+    <div class="browse">
+        
+        <div>
+        <label>Location</label>
+        <input type="text"value="location"max="30"placeholder="Nairobi,Kenya"required> 
+        </div>
+        <div>
+        <label>category</label>
+        <select name="category">
+            <option value="" disabled selected required>All categories</option>
+            <option value="bedsitter">Bed Sitter</option>
+            <option value="single-room">Single Room</option>
+            <option value="one-bed">One Bed apartment</option>
+            <option value="two-bed">Two bed apartment</option>
+            <option value="three-bed">Three Bed Apartment</option>
+        </select>
+        </div>
+        <div>
+        <label>Price Range</label>
+         <select name="price">
+            <option value="" disabled selected required>Any Price</option>
+            <option value="">under 10,000Ksh</option>
+            <option value="">10,000Ksh - 25,000Ksh</option>
+            <option value="">25,000Ksh - 50,000Ksh</option>
+            <option value="">50,000Ksh - 100,000Ksh</option>
+            <option value="">Above 100,000</option>
+        </select>
+        </div>
+        <button type="submit">Search</button> 
+    </div>
+       
+    </div>
+</section>
+
+
+<!---services----------------------->
+
+<section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="serviceWrap">
+    <div class="text">
+        <img src="Images/undraw_suburbs_zzmj.svg" alt="">
+        <div class="buy-description">
+            <h3>Own a property</h3>
+            <p>Exlore the vast collection of homes and find whichever suits
+                you
+            </p>
+        </div>
+    </div>
+    <div class="text">
+        <div class="sell-description">
+            <h3>Sell your property</h3>
+            <p>Post your home and interact with potential buyers across Kenya
+            </p>
+        </div>
+        <img src="Images/undraw_for-sale_7qjb.svg" alt="">
+        
+    </div>
+    <div class="text">
+        <img src="Images/undraw_best-place_dhzp.svg" alt="">
+        <div class="rent-description">
+            <h3>Rent a property</h3>
+            <p>Explore rental apartments for rental near you 
+            </p>
+        </div>
+    </div>
+    <div class="text">
+        <div class="sell-description">
+            <h3>Customer Service </h3>
+            <p>Facing challenges with the site or need assistance ?,our Customer
+                services are on 24/7.
+            </p>
+        </div>
+        <img src="Images/undraw_mobile-assistant_iifm.svg" alt="">
+        
+    </div>
+    </div>
+</section>
+
+
+<!-------Accomodation grid-------------->
+
+
+<section class="Listings" id="Listings">
+    <h2>Available Listings</h2>
+    <div class="grid">
+        <div class="listing-card">
+            <div class="top">
+                <p>name</p>
+            </div>
+            <div class="image">
+                 <img src="Images\tierra-mallorca-rgJ1J8SDEAY-unsplash.jpg" alt="listing card">
+            </div>
+           <div class="details">
+            <h4>Modern home</h4>
+            <p><span><img src="Icons/location.png" alt="location icon"></span>location</p>
+            <h3><span>30,000/=</span></h3>
+            <div class="featuresFlex">
+
+            </div>
+            <div class="description">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, laborum?</p>
+            </div>
+                <button>more details</button>
+           </div>
+        </div>
+         <div class="listing-card">
+            <div class="top">
+                <p>name</p>
+            </div>
+            <div class="image">
+                 <img src="Images\tierra-mallorca-rgJ1J8SDEAY-unsplash.jpg" alt="listing card">
+            </div>
+           <div class="details">
+            <h4>Modern home</h4>
+            <p><span><img src="Icons/location.png" alt="location icon"></span>location</p>
+            <h3><span>30,000/=</span></h3>
+            <div class="featuresFlex">
+
+            </div>
+            <div class="description">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, laborum?</p>
+            </div>
+                <button>more details</button>
+           </div>
+        </div>
+         <div class="listing-card">
+            <div class="top">
+                <p>name</p>
+            </div>
+            <div class="image">
+                 <img src="Images\tierra-mallorca-rgJ1J8SDEAY-unsplash.jpg" alt="listing card">
+            </div>
+           <div class="details">
+            <h4>Modern home</h4>
+            <p><span><img src="Icons/location.png" alt="location icon"></span>location</p>
+            <h3><span>30,000/=</span></h3>
+            <div class="featuresFlex">
+<!----dont forget about the features---------->
+            </div>
+            <div class="description">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, laborum?</p>
+            </div>
+                <button>more details</button>
+           </div>
+        </div>
+         
+
+    </div>
+    <button>View all properties</button>
+</section>
+
+
+<!------footer------------------>
+
+
+
+
+<footer class="home-footer"id="contact">
+    <div class="footerWrap">
+    <div class="left">
+    <div class="logo">
+        <img src="Icons/home.png">
+        <p>Haven<span>Find</span></p>
+    </div>
+
+    <div class="quickLinks">
+        <div>
+               <h3>Quick Links</h3>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#Listings">Listings</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+         <a href="#home"class="toTop">&uarr;</a>
+        </div>
+       
+        <div class="socials">
+            <h3>Connect with us</h3>
+            <div class="socialsIcons">
+                <img src="Icons/linkedin.png" alt="linkedIn">
+                <img src="Icons/github.png" alt="github">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="right">
+    <div class="contactForm">
+        <div class="header">
+            <h3>Get In Touch</h3>
+            <p>For any queries, complains or complements, feel free to reach out</p>    
+            </div>
+            <div class="name-Email">
+                <div>
+                    <label for="name">Full Name</label>
+                    <input type="text"placeholder="eg, Edith Kenya"required id="name">
+                </div>
+                <div>
+                     <label for="email">Email</label>
+                     <input type="text"placeholder="myEmail@google.com">
+                </div>
+        </div>
+        <div>
+            <label for="message">Message</label>
+                <textarea placeholder="how can we help you? ..." required
+                id="message"></textarea>
+          
+        </div>
+        
+        <button type="submit"id="submit-btn"><span><img src="Icons/paper-plane.png" alt=""></span>
+        Send Message</button>
+    </div>
+</div>
+
+</div>
+<div class="copyright">
+   <p>&copy; 2026 HavenFind. All Rights Reserved.</p> 
+</div>
+
+   </footer>
+</body>
+</html>
