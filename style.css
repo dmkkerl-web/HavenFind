@@ -122,13 +122,15 @@ section{
     background-position: center;
     background-size:cover;
     background-repeat: no-repeat;
-    display:flex;
+    display:flex;flex-direction:column;
+    box-sizing:border-box;
     justify-content:center;
     align-items:center;min-height:85vh;
     padding:60px 20px;
+    overflow:hidden;
 }
 .hero .container{
-  width:100%;max-width:1000px;
+  width:100%;
   text-align:center;
 }
 .hero .container p{
@@ -148,24 +150,23 @@ section{
     display:flex;margin-top:1rem;
     border:1px solid var(--border);
     background-color:white;
-    width:100%;border-radius: .5rem;
+    width:700px;margin-inline:auto;border-radius: .5rem;
     height:auto;flex-direction: column;
     padding:2rem;
     gap:.5rem;
 }
 
 .hero .container .browse div{
-    display:flex;
+    display:flex;margin-bottom:1rem;
     flex-direction: column;
 }
 .hero .container .browse label{
-    text-align:left;
+    text-align:left;font-weight:bold;
 }
 .hero .container .browse input,
 .hero .container .browse select{
     padding:.5rem;border-radius:.5rem;
-    border:none;
-    border-bottom:1px solid grey;
+    border:none;outline:1px solid var(--primary);
 }
 .hero .container .browse button{
     padding:.5rem 3rem;
@@ -293,7 +294,7 @@ section{
     border:none;
     padding:1rem;
     margin:0 auto;
-    width:81%;
+    width:auto;
     margin-top:1rem;
 }
 .Listings button:hover{
