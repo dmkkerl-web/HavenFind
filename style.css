@@ -192,6 +192,29 @@ section{
     align-items:center;padding-bottom:1rem; 
   
 }
+.services .text .support img{
+    width:30px;
+}
+.services .text .support{
+    align-items:center;display:flex;
+    gap:1rem;border-right:1px solid grey;
+    height:2rem;font-weight:bold;
+    
+}
+.services .text .support:last-child{
+    border-right:none;
+}
+.services .text .supportWrap{
+    display:flex;gap:1rem;margin-top:1rem;
+    align-items:flex-end;justify-content:right;
+}
+.services .text .support a{
+    color:black;text-decoration:none;
+    padding:1rem;
+}
+.services .text .support a:hover{
+    text-decoration:underline;color:var(--primary);
+}
 .services div img{
     width:300px;
 }
@@ -205,9 +228,11 @@ section{
     width:500px;
 }
 .services .sell-description{
-    text-align:right;
+    text-align:right;display:flex;
+    flex-direction: column;
     width:500px;
 }
+
 .services .rent-description{
     text-align:left;
     width:500px;
@@ -232,25 +257,29 @@ section{
     margin: 12px auto 0;
     border-radius: 5px;
 }
- .Listings .grid{
+ .Listings .grid,
+ .main .grid{
     display:grid;gap:1px;
     margin-top:1rem;
     justify-content: center;
     grid-template-columns: repeat(auto-fit,20rem);
 }
-.Listings .listing-card{
+.Listings .listing-card,
+.main .listing-card{
     border:1px solid var(--border);
-    position:relative;
+    position:relative;background-color:white;
     overflow:hidden;
     transition:0.3s ease-in-out;
 }
-.Listings .listing-card .image img{
+.Listings .listing-card .image img,
+.main .listing-card .image img{
   object-fit: cover;
   width:100%;
   transition:0.3s ease-in-out;
 
 }
-.Listings .listing-card .top{
+.Listings .listing-card .top,
+.main .listing-card .top{
     position:absolute;
     top:1rem;
     left:1rem;
@@ -261,49 +290,56 @@ section{
     border:none;
     z-index:1;
 }
-.Listings .listing-card .details{
+.Listings .listing-card .details,
+.main .listing-card .details{
     padding:1rem;
     width:100%;
     display:flex;
     flex-direction: column;
     box-sizing: border-box;
 }
-.Listings .listing-card .details span img{
+.Listings .listing-card .details span img,
+.main .listing-card .details span img{
     width:15px;
 }
-.Listings .listing-card .details span{
+.Listings .listing-card .details span,
+.main .listing-card .details span{
     color:var(--primary);
 }
-.Listings .listing-card .details button{
+.Listings .listing-card .details button,
+.main .listing-card .details button{
     padding:.5rem;width:100%;
     background-color: var(--primary);
     border:none;
     color:white;
 }
-.Listings .listing-card .details button:hover{
+.Listings .listing-card .details button:hover,
+.main .listing-card .details button:hover{
     opacity:0.7;
 }
-.Listings .listing-card:hover img {
+.Listings .listing-card:hover img,
+.main .listing-card:hover img {
     transform:scale(1.03);
 }
-.Listings .listing-card:hover{
+.Listings .listing-card:hover,
+.main .listing-card:hover{
         box-shadow:0px 2px 6px rgba(0,0,0,0.6);
         transform:translateY(-5px);
 }
-.Listings button{
-    border:none;
-    padding:1rem;
-    margin:0 auto;
+.Listings a{
+    border:none;color:black;
+    padding:1rem;background-color:var(--primary-light);
+    margin:0 auto;text-decoration:none;
     width:auto;
     margin-top:1rem;
 }
-.Listings button:hover{
+.Listings a:hover{
     opacity:0.7;
 }
 /*footer*/
  .home-footer{
     background-color:var(--navy);
-    display:flex;
+    display:flex;font-size:1.2rem;
     color:white;
     flex-direction:column;
     min-height:85vh;
@@ -312,16 +348,7 @@ section{
 .footerWrap .quickLinks{
     position:relative;
 }
-.footerWrap .quickLinks .toTop {
-    border:1px solid white;
-    width:20px;color:white;
-    height:20px;align-items:center;
-    padding:1rem;justify-content:center;
-    border-radius:100%;display:flex;
-    position:absolute;
-    bottom:-4rem;
-    left:.5rem;
-}
+
 footer .copyright p{
     text-align:center;
     background-color:var(--navy);
@@ -362,13 +389,13 @@ footer .copyright p{
     display:flex;
 }
 .footerWrap .contactForm div{
-    display:flex;
+    display:flex;margin-bottom:1rem;
     flex-direction:column;
 }
 .footerWrap .contactForm input,
 .footerWrap .contactForm textarea,
 .footerWrap .contactForm button{
-    padding:.5rem;
+    padding:.5rem;color:white;
     background-color: var(--navy-secondary);
   
 }
@@ -381,7 +408,7 @@ footer .copyright p{
 }
 .footerWrap .contactForm input,
 .footerWrap .contactForm textarea{
-    outline-color:white;
+    outline-color:var(--border);
       border:none;
 }
 .footerWrap .left .socialsIcons img{
@@ -432,7 +459,7 @@ footer .copyright p{
 
 .main{
    padding-top:4rem;
-    background-color:rgba(144,238,144,0.25)
+    background-color:rgba(144,238,144,0.25);
 }
 .main .action{
     margin-top:2rem;
@@ -524,3 +551,46 @@ footer .copyright p{
     width:30px;
 
 }
+/*Listings Page styling*/
+.main .categoryFlex{
+    display:flex;justify-content:center;
+    gap:1rem;margin-top:1rem;
+}
+.main .categoryFlex button{
+    padding:.5rem 1rem;
+    border-radius:.5rem;
+    border:none;color:black;
+    background-color:white;
+    border:1px solid var(--primary);
+}.main .categoryFlex button:hover{
+    background:lightgreen;
+}
+
+/*Post property styling*/
+.post-main{
+    background-color:rgba(144,238,144,0.25);
+}
+.post-main .post-header{
+    text-align:center;padding:2rem;
+    background-color:white;
+}
+.post-main .post-header p{
+    color:var(--primary);
+}
+.post-main .post-form{
+    background-color:white;
+    padding:1rem;width:100%;
+    max-width:1000px;
+}
+.post-main .form-container{
+    margin-top:4rem; display:flex; justify-content:center;
+    align-items:Center;width:100%;
+} 
+.post-main .post-form .head{
+    display:flex;align-items: center;
+    margin-bottom:2rem; justify-content:space-between;
+}
+.post-main .post-form .head div{
+    display:flex;flex-direction:column;
+}
+

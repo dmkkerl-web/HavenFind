@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List your property</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">
+        <img src="Icons/home.png">
+        <p>Haven<span>Find</span></p>
+    </div>
+    <ul class="links">
+        <li><a href="./index.html#home">Home</a></li>
+        <li><a href="./index.html#services">Services</a></li>
+        <li><a href="./index.html#Listings">Listings</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+    </ul>
+    
+    <div class="right">
+    <a href="#"class="sign-in">Sign in</a>
+    <a href="#"class="list">List a property</a>
+    </div>
+   
+</nav>
+<section class="post-main">
+    <div class="post-header">
+        <p><span>List your property here</span></p>
+        <h1>Post your property and interact with potential home owners</h1>
+    </div>
+    <div class="form-container">
+        <div class="post-form">
+        <div class="head">
+            <div>
+                <h2>Property submission details</h2>
+            <p>Complete the section below to publish your listing</p>
+            </div>
+            <div>
+                <p><span>*</span>indicates a required field</p>
+            </div>
+        </div>
+        <div class="post-input-fields">
+            <div class="sectionA">
+
+             <div>
+                <label for="title">Property Title <span>*</span>
+                </label>
+                <input type="text"id="title"required max="30">
+            </div>
+            <div>
+                <label for="category">Property Category <span>*</span></label>
+                <select id="select" required>
+                    <option value="" selected disabled required>Select Property Category</option>
+                    <option value="Bed Sitter">Bed Sitter</option>
+                    <option value="Single Room">Single Room</option>
+                    <option value="One Bed Room">One Bed Room</option>
+                    <option value="Two Bed Room">Two Bed Room</option>
+                    <option value="Three Bed Room">Three Bed Room</option>
+                </select>
+            </div>
+            <div>
+                <label for="price">Property Price (Ksh) <span>*</span></label>
+                <input type="number"min="100">
+            </div>
+            <div>
+                <label for="type">Listing type <span>*</span></label>
+                <radio></radio>
+            </div>
+            <div>
+                <label for="payment">Payment Frequency</label>
+                <select required id="payment">
+                    <option value="Monthly" required>Monthly</option>
+                    <option value="Yearly">Yearly</option>
+                    <option value="night">Per Night</option>
+                    <option value="Weekly">Weekly</option>
+                    <option value="Semester">Per Semester</option>
+                </select>
+            </div>
+            </div>
+            <div class="sectionB">
+                <h2>Section B:Property Location</h2>
+            </div>
+        </div>
+    </div>
+    </div>
+</section>
+</body>
+</html>
