@@ -166,7 +166,7 @@ section{
 .hero .container .browse input,
 .hero .container .browse select{
     padding:.5rem;border-radius:.5rem;
-    border:none;outline:1px solid var(--primary);
+    border:1px solid var(--border);outline-color:green;
 }
 .hero .container .browse button{
     padding:.5rem 3rem;
@@ -306,15 +306,16 @@ section{
 .main .listing-card .details span{
     color:var(--primary);
 }
-.Listings .listing-card .details button,
-.main .listing-card .details button{
+.Listings .listing-card .details a,
+.main .listing-card .details a{
     padding:.5rem;width:100%;
     background-color: var(--primary);
-    border:none;
+    border:none;text-align:center;
+    text-decoration:none;box-sizing:border-box;
     color:white;
 }
-.Listings .listing-card .details button:hover,
-.main .listing-card .details button:hover{
+.Listings .listing-card .details a:hover,
+.main .listing-card .details a:hover{
     opacity:0.7;
 }
 .Listings .listing-card:hover img,
@@ -568,6 +569,7 @@ footer .copyright p{
 
 /*Post property styling*/
 .post-main{
+    min-height: 100vh;
     background-color:rgba(144,238,144,0.25);
 }
 .post-main .post-header{
@@ -578,9 +580,9 @@ footer .copyright p{
     color:var(--primary);
 }
 .post-main .post-form{
-    background-color:white;
-    padding:1rem;width:100%;
-    max-width:1000px;
+    background-color:white;padding-bottom:2rem;
+    padding:1rem;width:100%;margin-bottom:2rem;
+    max-width:1000px; box-sizing:border-box;
 }
 .post-main .form-container{
     margin-top:4rem; display:flex; justify-content:center;
@@ -593,4 +595,215 @@ footer .copyright p{
 .post-main .post-form .head div{
     display:flex;flex-direction:column;
 }
+.post-main .post-form span{
+    color:red;margin-right:1rem;margin-left:.5rem;
+}
+.post-main .post-form .post-input-fields .sectionA{
+    display:flex;width:100%;flex-direction:column;
+}
+.post-main .post-form .post-input-fields .sectionA input,
+.post-main .post-form .post-input-fields .sectionA select{
+    width:100%;padding:.5rem; box-sizing: border-box;outline-color:green;
+    border-radius:.5rem;border:1px solid var(--border);
+}
+.post-main .post-form .post-input-fields .sectionA .type-radio{
+    display:flex; gap:1rem;
+}
+.post-main .post-form .post-input-fields .sectionA .type-radio input{
+    display:none;
+}
+.post-main .post-form .post-input-fields .sectionA .type-radio label{
+    border:1px solid var(--border);
+    padding:1rem;cursor:pointer;
+    border-radius:.5rem;
 
+}
+.post-main .post-form .post-input-fields .sectionA .type-radio input:checked +label{
+    background-color:lightgreen;
+    border:1px solid var(--primary);
+}
+.sectionB .notice,
+.sectionC .notice,
+.sectionE .notice{
+    border:1px solid var(--primary);
+    padding:1rem;border-radius:.5rem;
+    background-color:rgba(144, 238, 144, 0.69);
+}
+.sectionB{
+    margin-top:2rem;
+}
+.sectionB .input-fields div{
+    display:flex;width:100%;
+    flex-direction:column;
+}
+.sectionB .input-fields{
+    display:flex;margin-top:1rem;margin-bottom:1rem;
+}
+.sectionB .input-fields input,
+.sectionB .input-fields select{
+    width:100%;padding:.5rem;
+    border-radius:.5rem;border:1px solid var(--border);
+}
+.sectionB .googleMaps iframe{
+    border:1px solid var(--border);
+    width:100%; background-color:lightgrey;
+}
+.sectionB .googleMaps p{
+    color:var(--primary);
+}
+.sectionC{
+    margin-top:2rem;
+}
+.sectionC .features{
+    display:flex;margin-top:1rem;
+}
+.sectionC .features input,
+.sectionC .features select{
+    width:100%;padding:.5rem; border:1px solid var(--border);
+    border-radius:.5rem;
+}
+.sectionC .description textarea{
+    height:150px; border: 1px solid var(--primary);
+    width:100%;padding:.5rem;box-sizing:border-box;
+    border-radius:.5rem;outline:green;
+}
+.sectionD{
+    margin-top:2rem;
+}
+.sectionD .uploadBox img{
+    width:30px;
+}
+.sectionD .uploadBox{
+    text-align:center;
+    border:1px dotted;
+    padding:.5rem;border-radius:.5rem;
+    background:rgba(144, 238, 144, 0.43);
+}
+.sectionD .imageBox{
+    margin-top:2rem;
+    width:100%;   
+}
+
+.sectionD .image-preview{
+    display:flex;width:100%; gap:.5rem;flex-wrap:wrap;
+}
+.sectionD .container{
+    width:200px; height:200px; position:relative;
+}
+.sectionD .container img{
+    width:100%;object-fit:cover; border-radius:.5rem;
+}
+.sectionD .container .removeBtn{
+    position:absolute;font-weight:bold;border:none;padding:.4rem;
+    top:.2rem;background-color:rgba(255, 255, 255, 0.535);border-radius:100%;
+    right:.2rem;cursor:pointer;
+}
+.sectionD .container .removeBtn:hover{
+    background-color:white;
+}
+.sectionD .uploadBox:hover{
+    border:2px solid var(--primary);
+    opacity:0.7;
+}
+.sectionD .uploadBox span{
+    color:var(--primary);
+    text-decoration:underline;
+}
+.sectionC .description{
+    width:100%;margin-top:1rem;
+}
+.sectionE{
+    margin-top:2rem;display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+.sectionE .methods input{
+    display:none;
+}
+.sectionE .contactMethod{
+    display:flex;flex-direction:column;margin-top:1rem;
+}
+.sectionE .methods{
+    margin-top:2rem;
+}
+.sectionE .methods label{
+    border:1px solid var(--border);
+    padding:1rem;
+    border-radius:.5rem;
+}
+.sectionE .contact-form-input{
+    display:flex;justify-content:space-between;
+    gap:1rem;box-sizing:border-box;
+}
+.sectionE .contact-form-input div{
+    box-sizing:border-box;
+    display:flex; flex-direction:column;width:100%;
+}
+.sectionE .contact-form-input input{
+    padding:.5rem;border-radius:.5rem;
+    border:1px solid var(--border);width:80%;
+}
+.sectionE .methods input:checked +label{
+    border:1px solid var(--primary);
+    background-color:lightgreen;
+}
+.sectionE .notice{
+    margin-top:2rem;
+}
+.sectionE .agreement{
+    display:flex;gap:1rem;
+}
+.sectionE .alert img{
+    width:30px;
+}
+.sectionE .alert{
+    border-top:1px solid var(--border);padding-top:1rem;
+    border-bottom:1px solid var(--border);padding-bottom:1rem;
+    display:flex;align-items:center;gap:1rem;
+}
+.sectionE .btn{
+    display:flex;
+    gap:1rem;
+}
+.sectionE .btn button{
+background-color:var(--primary);
+padding:.5rem;text-align:center;
+border:none;
+color:white;border-radius:.5rem;
+}
+.sectionE .btn button:hover{
+    opacity:0.7;
+}
+
+/*more details styling*/
+.preview-main{
+    background-color:whitesmoke;width:100%;
+    padding-top:3rem;
+}
+.preview-main .head{
+    display:flex;
+    flex-direction:column;
+    border-bottom:1px solid var(--border);
+    padding-bottom:1rem;
+}
+.head .status{
+    display:flex;gap:1rem;
+}
+.head .status p{
+    background-color:lightgreen;
+    padding:.5rem;border-radius:.5rem;
+}
+.head .title-price{
+    width:100%;box-sizing:border-box;
+    display:flex;justify-content:space-between;
+}
+.preview-container{
+    display:flex;flex-direction:column;background-color:white;
+    margin:0 auto;max-width:1000px;padding:2rem;
+    border-radius:.5rem;
+}
+.head span{
+    background:white;border-radius:.5rem;
+    color:var(--primary);padding:1rem;
+    border:1px solid var(--border);
+}

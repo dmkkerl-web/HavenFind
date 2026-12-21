@@ -35,7 +35,7 @@
         <div class="post-form">
         <div class="head">
             <div>
-                <h2>Property submission details</h2>
+                <h2>Section A: Property submission details</h2>
             <p>Complete the section below to publish your listing</p>
             </div>
             <div>
@@ -50,7 +50,6 @@
                 </label>
                 <input type="text"id="title"required max="30">
             </div>
-            <div>
                 <label for="category">Property Category <span>*</span></label>
                 <select id="select" required>
                     <option value="" selected disabled required>Select Property Category</option>
@@ -60,16 +59,20 @@
                     <option value="Two Bed Room">Two Bed Room</option>
                     <option value="Three Bed Room">Three Bed Room</option>
                 </select>
+                <div>
+                <label for="type">Listing type <span>*</span></label>
+                <div class="type-radio">
+                    <input type="radio" id="rent"name="listingType"value="rent">
+                     <label for="rent"> For rent</label>
+                    <input type="radio"id="sale" name="listingType"value="sale">
+                    <label for="sale">For sale</label>
+               
+                </div>
             </div>
             <div>
                 <label for="price">Property Price (Ksh) <span>*</span></label>
                 <input type="number"min="100">
-            </div>
-            <div>
-                <label for="type">Listing type <span>*</span></label>
-                <radio></radio>
-            </div>
-            <div>
+                <div>
                 <label for="payment">Payment Frequency</label>
                 <select required id="payment">
                     <option value="Monthly" required>Monthly</option>
@@ -80,12 +83,154 @@
                 </select>
             </div>
             </div>
+            
+            
+            </div>
             <div class="sectionB">
                 <h2>Section B:Property Location</h2>
+                <div class="notice"><p>Providing accurate location details helps
+                    home seekers locate your property easily
+                </p></div>
+                <div class="input-fields">
+                      <div>
+                    <label for="county">County <span>*</span></label>
+                    <select required>
+                        <option value=""selected disabled>Select county</option>
+                        <option value="Baringo">Baringo</option>
+                         <option value="Bomet">Bomet</option>
+                          <option value="Bungoma">Bungoma</option>
+                           <option value="Busia">Busia</option>
+                            <option value="Elgeyo-Marakwet">Elgeyo-Marakwet</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="town">Town/city <span>*</span></label>
+                    <input type="text" required>
+                </div>
+                </div>
+              <div class="googleMaps">
+                <p> Google Maps coming soon</p>
+                <iframe src="" frameborder="1"></iframe>
+              </div>
+            </div>
+
+            <div class="sectionC">
+                <h2>Section C: Property Details</h2>
+                <div class="notice"><p>Be honest when listing property features</p></div>
+                <div class="features">
+                    <div>
+                        <label for="beds">Rooms <span>*</span></label>
+                    <select required id="beds">
+                        <option value="1">1 Bedroom</option>
+                        <option value="2">2 Bedrooms</option>
+                        <option value="3">3 Bedrooms</option>
+                    </select>
+                    </div>
+                    <div>
+                        <label for="baths">Bathrooms <span>*</span></label>
+                        <select required id="baths">
+                            <option value="1">1 Bathroom</option>
+                            <option value="2">2 Bathrooms</option>
+                            <option value="0">External</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="kitchen">Kitchens <span>*</span></label>
+                        <select required>
+                            <option value="1">1 kitchen</option>
+                            <option value="2">2 kitchens</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="furnishing">Furnishing <span>*</span></label>
+                        <select required id="furnishing">
+                            <option value="Full">Fully furnished</option>
+                            <option value="Partial">Partially furnished</option>
+                            <option value="None">Unfurnished</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="description">
+                    <p>Describe your property <span>*</span></p>
+                    <textarea placeholder="Tell us more about your property"></textarea>
+                </div>
+            </div>
+            <div class="sectionD">
+                <h2>Section D : Images</h2>
+                <div class="uploadBox">
+                <input type="file" accept="image/*"multiple hidden id="file">
+                <label for="file">
+        
+                    <img src="Icons/cloud-computing.png" alt="upload images">
+                    <h3>Upload property images</h3>
+                    <p>Drag and Drop images here or click here to upload</p>
+                    <small>Upload clear, high-quality images of your property.(JPG,PNG)</small>
+                </label>
+               
+                </div>
+                <div class="imageBox">
+                     <div class="image-preview" id="imagePreview"></div>
+                </div>
+                
+            </div>
+            <div class="sectionE">
+                <h2>Section E: Contact Information</h2>
+                <div class="contact-form-input">
+                    <div>
+                    <label for="name">Your Name <span>*</span></label>
+                    <input type="text"id="name">
+                    </div>
+                    <div>
+                    <label for="phone">Phone Number <span>*</span></label>
+                    <input type="text"id="phone">
+                    </div>
+                    <div>
+                    <label for="email">Email</label>
+                    <input type="text"id="email">
+                    </div>
+                   
+                   
+                   
+                </div>
+                <div class="contactMethod">
+                    <p>Preferred Contact Method <span>*</span></p>
+                    <div class="methods">
+                        <input type="radio"id="call" name="method">
+                        <label for="call">Phone Call</label>
+
+                        <input type="radio"id="emailME" name="method">
+                        <label for="emailME">E-mail</label>
+
+                        <input type="radio"id="wa.me"name="method">
+                        <label for="wa.me">Whatsapp</label>
+                    </div>
+                    <div class="notice">
+                        <p>Your contact information is kept secure and 
+                            will only be used to facilitate direct communication
+                        with interested tenants or buyers </p>
+                    </div>
+                </div>
+                <div class="agreement">
+                    <input type="checkbox" id="agree"required>
+                    <label for="agree">I confirm that the information provided
+                        is accurate and i have the permission to list this property
+                    </label>
+                </div>
+                <div class="alert">
+                    <img src="Icons/alert.png" alt="alert">
+                    <p>Your property listing can be reviewed before publication</p>
+                </div>
+                <div class="btn">
+                <button type="submit">&uarr; Publish Property</button>
+                <button type="submit"> Save as Draft</button>
+                <!---------------implement a progress bar here-------->
+                </div>
+                
             </div>
         </div>
     </div>
     </div>
 </section>
+<script src="post.js"></script>
 </body>
 </html>
