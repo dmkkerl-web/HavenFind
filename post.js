@@ -3,9 +3,11 @@ let imagePreview =document.getElementById("imagePreview");
 
 let selectedImages=[];
 imageInput.addEventListener("change",()=>{
-    selectedImages =Array.from(imageInput.files);
+    const newImages=Array.from(imageInput.files);
+    selectedImages =[...selectedImages, ...newImages];
 
     displayImages();
+    console.log(selectedImages);
 });
 
 function displayImages(){

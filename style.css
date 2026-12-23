@@ -688,10 +688,11 @@ footer .copyright p{
     display:flex;width:100%; gap:.5rem;flex-wrap:wrap;
 }
 .sectionD .container{
-    width:200px; height:200px; position:relative;
+    width:200px;  overflow:hidden; position:relative; border:1px solid red;
+    height:200px;
 }
 .sectionD .container img{
-    width:100%;object-fit:cover; border-radius:.5rem;
+    width:100%;object-fit:cover; border-radius:.5rem;height:100%;
 }
 .sectionD .container .removeBtn{
     position:absolute;font-weight:bold;border:none;padding:.4rem;
@@ -873,4 +874,79 @@ color:white;border-radius:.5rem;
 }
 .contact-method a:hover{
     opacity:0.7;
+}
+
+/*Sign-in styling*/
+form .head h1{
+    color:var(--primary);
+    text-align:center;
+}
+form .head p{
+    text-align:center;
+}
+form .head{
+    padding-bottom:1rem;
+}
+form{
+    display:flex; background-color:white;
+    flex-direction:column;
+    border:1px solid var(--border);
+    max-width:400px;padding:1rem;
+    margin:0 auto;
+    margin-top:3rem;border-radius:.4rem;
+    box-shadow:0 0 5px 12px rgba(0,0,0,0.10);
+}
+form span{
+    color:red;
+}
+form div{
+    display:flex;padding-top:.5rem;
+    flex-direction:column;
+
+}
+form div input{
+    padding:.5rem;
+    border-radius:.5rem;
+    border:1px solid var(--border);
+    outline-color:green;
+}
+form button{
+    padding:.5rem;
+    border-radius:.5rem;
+    border:1px solid var(--border);
+    background-color:var(--primary);
+    color:white;
+}
+form button:hover{
+    opacity:0.7;
+}
+form a{
+    text-decoration:none;
+    color:green;font-weight:bold;
+}
+form a:hover{
+    text-decoration:underline;
+}
+form .forgot-pass{
+    display:flex;
+    align-items:flex-end;
+    padding-top:1rem;
+}
+form .sign-in{
+    padding-top:2rem;
+}
+#sign-up,
+#sign-in{
+    display:none;
+}
+#sign-up.show,
+#sign-in.show{
+    display:flex;
+}
+.signIN-body{
+    height:100vh;
+    background-image:url(Images/apurv-das-ciN8mnrlvFY-unsplash.jpg);
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
 }

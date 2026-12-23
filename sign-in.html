@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="signIN-body">
+    <nav class="navbar">
+    <div class="logo">
+        <img src="Icons/home.png">
+        <p>Haven<span>Find</span></p>
+    </div>
+    <ul class="links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./index.html#services">Services</a></li>
+        <li><a href="./index.html#Listings">Listings</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+    </ul>
+    
+    <div class="right">
+    <a href="sign-in.html"class="sign-in">Sign in</a>
+    <a href="post.html"class="list">List a property</a>
+    </div>
+   
+</nav>
+
+<form action="submit"id="sign-in">
+    <div class="head">
+        <h1>Welcome Back !</h1>
+        <p>Let's sign you in</p>
+    </div>
+    <div class="input-sections">
+        <div>
+            <label for="name">UserName <span>*</span></label>
+            <input type="text" id="name"required>
+        </div>
+        <div>
+            <label for="Password">Password <span>*</span></label>
+            <input type="password"id="password"required>
+        </div>
+        <div class="forgot-pass">
+            <a href="#">Forgot your password ?</a>
+        </div>
+        
+        <div class="sign-in-btn">
+            <button>Sign in</button>
+        </div>
+        <div class="sign-in" >
+            <small>Don't have an account ? <a href="#"id="signUP-btn">Sign up</a></small>
+        </div>
+        
+    </div>
+</form>
+<!----Sign up-------->
+<form action="submit" id="sign-up">
+    <div class="head">
+        <h1>Welcome to HavenFind</h1>
+        <p>Fill in the fields below to create an account</p>
+    </div>
+    <div>
+        <label for="FName">First Name <span>*</span></label>
+        <input type="text"required id="FName">
+    </div>
+    <div>
+        <label for="LName">Last Name</label>
+        <input type="text"required id="LName">
+    </div>
+    <div>
+        <label for="Email">Your Email <span>*</span></label>
+        <input type="email"id="Email"required>
+    </div>
+    <div>
+        <label for="Password">Create your password <span>*</span></label>
+        <input type="text" id="Password">
+    </div>
+    <div>
+        <label for="CPassword">Confirm your password <span>*</span></label>
+        <input type="text" id="CPassword">
+    </div>
+    <div>
+        <button type="submit">Sign Up</button>
+    </div>
+    <div class="sing-in">
+        <small>Already have an account ? <a href="#"id="signIN-btn">Sign in</a>
+        </small>
+    </div>
+</form>
+<script src="Authentication.js"></script>
+</body>
+</html>
