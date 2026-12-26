@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class>
+ <nav class="navbar">
+    <div class="logo">
+        <img src="Icons/home.png">
+        <p>Haven<span>Find</span></p>
+    </div>
+    <ul class="links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./index.html#services">Services</a></li>
+        <li><a href="./index.html#Listings">Listings</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+    </ul>
+    
+    <div class="right">
+    <a href="sign-in.html"class="sign-in">Sign in</a>
+    <a href="post.html"class="list">List a property</a>
+    </div>
+   
+</nav>
+<section class="profile-page">
+    <div class="header">
+        <div class="p-image">
+            <img src="Images\apurv-das-ciN8mnrlvFY-unsplash.jpg" alt="">
+        </div>
+        <div class="p-details">
+            <div class="left">
+            <h1>Username</h1>
+            <small> <img src="Icons/email.png" alt=""> email@user.gmail.com</small>
+            </div>
+            <button id="edit">Edit profile</button>
+        </div>
+    </div>
+
+        <dialog id="dialogBox">
+            <form id="editProfile">
+            <label for="editFName">First Name <span>*</span></label>
+            <input type="text"required id="editFName">
+            <label for="editLName">Last Name</label>
+            <input type="text"id="editLName">
+
+            <label for="editEmail">Email <span>*</span></label>
+            <input type="text"required id="editEmail">
+            <label for="editNumber">Phone Number <span>*</span></label>
+            <input type="text"id="editNumber">
+            <div class="buttons">
+                <button class="cancel">cancel</button>
+                <button class="save">save changes</button>
+            </div>
+        </form>
+        </dialog>
+        
+</section>
+<script src="profile.js"></script>
+</body>
+</html>
